@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+   <link rel="stylesheet" href="books.css">
+</head>
+<body>
+<!-- navbar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <!-- logo -->
+     <a class="navbar-brand fw-bold" href="#">📚 BooksHub</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarScroll">
+      <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="home.html" >Home</a>
+        </li>
+        
+        <li class="nav-item">
+          <a class="nav-link" href="aboout.html">About Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html" >Contact</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="category.html"  style="color: #4946ee;" >Category</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+  <!-- Navbar -->
+  <header>
+    <h1>📚 Books<span>Hub</span></h1>
+  </header>
+
+  <!-- Search Box -->
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search books...">
+  </div>
+
+  <!-- Books Section -->
+  <div class="books-container" >
+
+    <div class="book-card">
+        <img src="html-bookpic.jpg" alt="HTML book">
+      <h3>Fully HTML Basics</h3>
+      <p>Complete html guide we learn concepts<br> <h2>Rs:1500</h2>
+      </p>
+      <a href="html-book pdf.pdf" target=" -blank">
+      <button>Open</button>
+      </a>
+    </div>
+
+    <div class="book-card">
+        <img src="css-img.jpg" alt="CSS BOOK">
+      <h3> All CSS Mastery</h3>
+      <p>Design beautiful websites <br> <h2>Rs: 1350</h2></p>
+      <a href="css-book.pdf" target="blank">
+      <button>Open</button>
+      </a>
+    </div>
+
+    <div class="book-card">
+       <img src="js-img.jpg" alt="JavaScript Book">
+      <h3>JavaScript Guide</h3>
+      <p>Make websites interactive <br> <h2>Rs:450</h2></p>
+      <a href="javascript_tutorial.pdf" target=" -blank">
+      <button>Open</button>
+      </a>
+    </div>
+
+    <div class="book-card">
+        <img src="images.jpg" alt="Dsa book">
+      <h3>Data Structures</h3>
+      <p>Learn DSA concepts easily <br> <h2>Rs:1220</h2></p>
+      <a href="Dsa-book.pdf" target="_blank">
+       <button>Open</button>
+      </a>
+      </div>
+  </div>
+<!-- footer  -->
+  <footer class="footer">
+    <div class="container">
+        <div class="row gy-4">
+
+            <!-- Logo Section -->
+            <div class="col-lg-3 col-md-6">
+                <h4 class="footer-logo">
+                    <i class="fas fa-book-open"></i> BOOKS <span>HUB</span>
+                </h4>
+                <p>
+                    Your trusted online bookstore.
+                    Discover, read and grow with
+                    Books Hub.
+                </p>
+
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-lg-3 col-md-6">
+                <h5>Quick Links</h5>
+                <ul class="footer-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Best Sellers</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- Customer Service -->
+            <div class="col-lg-3 col-md-6">
+                <h5>Customer Service</h5>
+                <ul class="footer-links">
+                    <li><a href="#">My Account</a></li>
+                    <li><a href="#">Order Tracking</a></li>
+                    <li><a href="#">Wishlist</a></li>
+                    <li><a href="#">Returns & Refunds</a></li>
+                    <li><a href="#">Help Center</a></li>
+                </ul>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="col-lg-3 col-md-6">
+                <h5>Newsletter</h5>
+                <p>Subscribe to get updates on new books and offers.</p>
+
+                <form class="newsletter-form">
+                    <input type="email"
+                           class="form-control"
+                           placeholder="Enter your email">
+                    <button type="submit"
+                            class="btn btn-warning">
+                        Subscribe
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        © 2024 Books Hub. All Rights Reserved.
+    </div>
+</footer> 
+    <script class="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

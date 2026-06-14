@@ -1,0 +1,79 @@
+body {
+  font-family:"Poppins", sans-serif;
+  margin: 0;
+    background: #061435;
+}
+/* Header */
+header {
+  background:  #0f172a;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+ header h1 span {
+    color: #f9a826;
+ }
+
+/* Search */
+.search-box {
+  text-align: center;
+  margin: 20px;
+}
+
+.search-box input {
+  width: 60%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Books layout */
+.books-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Book card */
+.book-card {
+  background: white;
+  width: 200px;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.book-card:hover {
+  transform: scale(1.05);
+}
+
+.book-card a button{
+    background:  #f9a826;
+    margin-top: 10px;
+}
+.book-card img{
+    width:100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+/* Button */
+button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  border: none;
+  background: #2d6cdf;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1a4fb0;
+}
